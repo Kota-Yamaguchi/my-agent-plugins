@@ -1,0 +1,8 @@
+{
+    "name": "my-plugins",
+    "description": "My plugins",
+    "version": "1.0.0",
+    "author": {
+    "name": "Me"
+    }
+}
