@@ -3,6 +3,6 @@
     "description": "My agent plugins",
     "version": "1.0.0",
     "author": {
-    "name": "Me",
+        "name": "Me"
     }
 }
