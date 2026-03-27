@@ -1,0 +1,13 @@
+{
+  "name": "my-agent-plugins",
+  "owner": {
+    "name": "Kota Yamaguchi"
+  },
+  "plugins": [
+    {
+      "name": "my-agent-plugins",
+      "source": "./",
+      "description": "My agent plugins"
+    }
+  ]
+}
